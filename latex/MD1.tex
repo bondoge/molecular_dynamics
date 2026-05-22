@@ -1,0 +1,106 @@
+
+\documentclass[letterpaper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage{ae,aecompl}
+\usepackage[utf8]{inputenc}
+\usepackage[T2A]{fontenc}
+\usepackage{multicol}
+\usepackage{lipsum}
+\usepackage{subcaption}
+\usepackage{float}
+\usepackage[hidelinks]{hyperref}
+
+%\input{embed_video.tex}
+
+\usepackage{graphicx}
+%\graphicspath{{../png/}{C:/Users/lliza/OneDrive/Desktop/6sem/bioinformatics/l7}}
+
+\usepackage{lmodern}
+
+\newcommand{\margin}{1.5cm}
+\usepackage[top=\margin,right=\margin,left=\margin,bottom=\margin]{geometry}
+
+\newcommand{\course}{}
+\newcommand{\assignment}{}
+\newcommand{\name}{}
+\newcommand{\id}{}
+\renewcommand{\date}{\today}
+
+\renewcommand{\theenumi}{\textbf{(\alph{enumi})}}
+\renewcommand{\labelenumi}{\theenumi}
+
+
+\begin{document}
+	
+ \section*{dipeptide HK (charmm36m, amber)}
+ \begin{figure}[H]
+\centering
+\begin{subfigure}{0.32\textwidth}
+    \includegraphics[width=\textwidth]{"C:/Users/lliza/OneDrive/Desktop/6sem/bioinformatics/l7/HK/MD_chm36m/png/rmsd.png"}
+    \caption{HK RMSD chm36m + tip3p}
+\end{subfigure}
+\begin{subfigure}{0.32\textwidth}
+    \includegraphics[width=\textwidth]{"C:/Users/lliza/OneDrive/Desktop/6sem/bioinformatics/l7/HK/MD_chm36m/png/radius.png"}
+    \caption{HK radius chm36m + tip3p}
+\end{subfigure}
+\begin{subfigure}{0.32\textwidth}
+    \includegraphics[width=\textwidth]{"C:/Users/lliza/OneDrive/Desktop/6sem/bioinformatics/l7/HK/MD_chm36m/png/msd.png"}
+    \caption{HK MSD chm36m + tip3p}
+\end{subfigure}
+
+\centering
+\begin{subfigure}{0.32\textwidth}
+    \includegraphics[width=\textwidth]{"C:/Users/lliza/OneDrive/Desktop/6sem/bioinformatics/l7/HK/MD_amber/png/rmsd.png"}
+    \caption{HK RMSD amber + soc}
+\end{subfigure}
+\begin{subfigure}{0.32\textwidth}
+    \includegraphics[width=\textwidth]{"C:/Users/lliza/OneDrive/Desktop/6sem/bioinformatics/l7/HK/MD_amber/png/radius.png"}
+    \caption{HK radius amber + soc}
+\end{subfigure}
+\begin{subfigure}{0.32\textwidth}
+    \includegraphics[width=\textwidth]{"C:/Users/lliza/OneDrive/Desktop/6sem/bioinformatics/l7/HK/MD_amber/png/msd.png"}
+    \caption{HK MSD amber + soc}
+\end{subfigure}
+\end{figure}
+ \subsection*{}
+
+ \section*{dipeptide LE (charmm36m, amber)}
+ \begin{figure}[H]
+\centering
+\begin{subfigure}{0.32\textwidth}
+    \includegraphics[width=\textwidth]{"C:/Users/lliza/OneDrive/Desktop/6sem/bioinformatics/l7/LE/MD_chm36m/png/rmsd.png"}
+    \caption{LE RMSD chm36m + tip3p}
+\end{subfigure}
+\begin{subfigure}{0.32\textwidth}
+    \includegraphics[width=\textwidth]{"C:/Users/lliza/OneDrive/Desktop/6sem/bioinformatics/l7/LE/MD_chm36m/png/radius.png"}
+    \caption{LE radius chm36m + tip3p}
+\end{subfigure}
+\begin{subfigure}{0.32\textwidth}
+    \includegraphics[width=\textwidth]{"C:/Users/lliza/OneDrive/Desktop/6sem/bioinformatics/l7/LE/MD_chm36m/png/msd.png"}
+    \caption{LE MSD chm36m + tip3p}
+\end{subfigure}
+
+\centering
+\begin{subfigure}{0.32\textwidth}
+    \includegraphics[width=\textwidth]{"C:/Users/lliza/OneDrive/Desktop/6sem/bioinformatics/l7/LE/MD_amber/png/rmsd.png"}
+    \caption{LE RMSD amber + soc}
+\end{subfigure}
+\begin{subfigure}{0.32\textwidth}
+    \includegraphics[width=\textwidth]{"C:/Users/lliza/OneDrive/Desktop/6sem/bioinformatics/l7/LE/MD_amber/png/radius.png"}
+    \caption{LE radius amber + soc}
+\end{subfigure}
+\begin{subfigure}{0.32\textwidth}
+    \includegraphics[width=\textwidth]{"C:/Users/lliza/OneDrive/Desktop/6sem/bioinformatics/l7/LE/MD_amber/png/msd.png"}
+    \caption{LE MSD amber + soc}
+\end{subfigure}
+\end{figure}
+
+
+%\section*{video HK}\label{sec:autoplay}
+%	\begin{center}
+%		\embedvideo{\includegraphics[width=\textwidth]{"C:/Users/lliza/OneDrive/Desktop/6sem/bioinformatics/l7/HK/%MD_chm36m/movie/movie5/chm5.00000.png"}}{"C:/Users/lliza/OneDrive/Desktop/6sem/bioinformatics/l7/HK/HK.mp4"}
+%	\end{center}
+
+
+\end{document}

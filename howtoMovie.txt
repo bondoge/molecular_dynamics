@@ -1,0 +1,21 @@
+download vmd
+https://www.ks.uiuc.edu/Research/vmd/alpha/
+
+
+installing ffmpeg
+https://phoenixnap.com/kb/ffmpeg-windows
+#(add path)
+
+make movie
+How do I create a VMD movie?
+For that purpose, select Rock and Roll option in the Movie Settings menu in the VMD Movie Generator window. Set the working directory to any convenient directory of your choice, give your movie a name, and click Make Movie. Once rendering is finished, open and view the movie with your favorite application.
+
+convert
+https://mini.ourphysics.org/wiki/index.php/How_to_make_movies_in_VMD
+
+
+
+https://www.compchems.com/vmd-movie-maker-recording-movies-from-molecular-simulations/#getting-started-with-vmd-movie-maker
+
+alternatively to ffmpeg you can use VideoMach (better for windows)
+https://gromada.com/videomach/
